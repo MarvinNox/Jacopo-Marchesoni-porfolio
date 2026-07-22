@@ -1,27 +1,3 @@
-@font-face {
-  font-family: "TTCommons";
-  src: url("../font/TTCommons-Light.woff") format("woff");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "TTCommons";
-  src: url("../font/TTCommons-Regular.woff") format("woff");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "TTCommons";
-  src: url("../font/TTCommons-Italic.woff") format("woff");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
 *,
 ::after,
 ::before {
@@ -30,7 +6,7 @@
 
 :root {
   color-scheme: light dark;
-  font-family: "Figtree", "TTCommons", sans-serif;
+  font-family: "Figtree", "IBM Plex Sans", sans-serif;
   line-height: 1.5;
   font-weight: 300;
   font-synthesis: none;
@@ -38,7 +14,7 @@
 
   /*! Font vars */
   --first-family: "Figtree", sans-serif;
-  --second-family: "TTCommons", sans-serif;
+  --second-family: "IBM Plex Sans", sans-serif;
 
   /*! Colors vars */
   --bg-light: #f8f8f8;
@@ -759,6 +735,7 @@ a {
   & span {
     font-size: 1rem;
     letter-spacing: 0.0125em;
+    padding-top: 8px;
   }
 }
 
